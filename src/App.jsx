@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Download, BarChart3 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 const CRITERIA = [
   {
@@ -323,6 +324,7 @@ export default function App() {
           <Download className="w-5 h-5" /> Export Results
         </button>
       </div>
+      <Analytics />
     </div>
   );
 }
